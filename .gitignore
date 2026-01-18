@@ -915,3 +915,7 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# Allow Next.js application library
+!lib/
+!lib/**
